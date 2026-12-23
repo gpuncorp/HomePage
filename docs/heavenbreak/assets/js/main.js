@@ -51,7 +51,7 @@
   }
   const gallery = select('[data-gallery]'); gallery.replaceChildren();
   screenshots.forEach((item,index) => {
-    const button = document.createElement('button'); button.className = 'gallery-item' + (index === 0 ? ' wide' : ''); button.setAttribute('aria-label', `${item.alt || item.caption || 'HEAVENBREAK'} — ${t.enlarge}`);
+    const button = document.createElement('button'); button.className = 'gallery-item'; button.setAttribute('aria-label', `${item.alt || item.caption || 'HEAVENBREAK'} — ${t.enlarge}`);
     const caption = document.createElement('span'); caption.className = 'gallery-caption'; caption.append(String(index+1).padStart(2,'0'));
     const label = document.createElement('span'); label.textContent = item.caption || '게임 화면'; const enlarge = document.createElement('span'); enlarge.textContent = t.enlarge; caption.append(label,enlarge); button.append(media(item,index),caption); button.addEventListener('click', () => openGallery(index,button)); gallery.append(button);
   });

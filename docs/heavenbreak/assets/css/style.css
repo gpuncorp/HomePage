@@ -20,3 +20,8 @@ body{font-family:Inter,Pretendard,'Noto Sans KR',system-ui,-apple-system,BlinkMa
 .character-art img[src$="lisa.webp"]{height:93.53%;bottom:2.6%}
 /* Hero copy sits nearer navigation, with a compact opening section. */
 .hero{align-items:flex-start;min-height:680px;height:85svh}.hero-content{padding-top:155px;padding-bottom:130px}@media(max-width:700px){.hero{min-height:650px;height:auto}.hero-content{padding-top:135px;padding-bottom:130px}}
+
+/* Current gameplay, Railburst showcase and balanced screenshot gallery. */
+.trailer{padding-top:70px;padding-bottom:80px}.gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.gallery-item.wide{grid-column:auto}.gallery-caption{font-size:11px;gap:8px}.gallery-caption>span:last-child{display:none}.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.mode-card{background:var(--surface);border:1px solid var(--border)}.mode-card>img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.mode-card>div{padding:28px}.mode-card h3{font-size:25px;margin-bottom:15px}.mode-card p:not(.eyebrow){color:var(--muted);font-size:15px;line-height:1.9}.modes h2{white-space:pre-line}.stove-button{border-color:#ef8b59;color:#ffd9c6;background:#b44d191f}.stove-button:hover{background:#b44d193d}.latest-watch{font-size:13px;display:inline-block;margin-top:20px}.hero .actions{flex-wrap:wrap}.hero-description{max-width:720px}@media(max-width:1050px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.mode-grid{grid-template-columns:1fr}.mode-card>div{padding:23px}.gallery-grid{grid-template-columns:1fr}.hero .actions .button{font-size:12px;padding:12px 16px}.trailer{padding-block:50px}.hero-copy{font-size:21px}.latest-watch{margin-top:15px}}
+
+.hero-note{display:none}

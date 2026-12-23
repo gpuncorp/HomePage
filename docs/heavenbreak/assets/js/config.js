@@ -4,7 +4,7 @@
  */
 window.HEAVENBREAK_CONFIG = {
   STEAM_URL: 'https://store.steampowered.com/app/4967150/HEAVENBREAK/',
-  STEAM_CTA: 'Steam에서 찜하기', // 출시 후: Steam에서 보기
+  STEAM_CTA: 'Steam에서 플레이', // 출시 후: Steam에서 보기
   CONTACT_EMAIL: '',
   HERO_IMAGE: 'assets/images/heavenbreak-hero.webp',
   LOGO_IMAGE: 'assets/images/heavenbreak-logo-trimmed.png',
@@ -19,11 +19,5 @@ window.HEAVENBREAK_CONFIG = {
     { category: 'BUILD YOUR POWER', title: '나만의 빌드 완성', description: '다양한 무기와 레벨업 업그레이드를 조합하세요. 강력한 패시브와 코어 스킬이 전투 스타일을 바꿉니다.', pending: false },
     { category: 'ONE MORE RUN', title: '다시 도전하는 즐거움', description: '짧고 반복해서 즐기기 좋은 전투 세션. 매번 달라지는 선택과 조합으로 새로운 생존 전략을 발견하세요.', pending: false }
   ],
-  SCREENSHOTS: [
-    { src: 'assets/images/screenshot-01.webp', alt: 'HEAVENBREAK — character close-up', caption: 'Character close-up' },
-    { src: 'assets/images/screenshot-02.webp', alt: 'HEAVENBREAK — third-person shooting', caption: 'Third-person shooting' },
-    { src: 'assets/images/screenshot-03.webp', alt: 'HEAVENBREAK — Mirror Disruption', caption: 'Mirror Disruption' },
-    { src: 'assets/images/screenshot-04.webp', alt: 'HEAVENBREAK — Steel Rain', caption: 'Steel Rain' },
-    { src: 'assets/images/screenshot-05.webp', alt: 'HEAVENBREAK — wave survival', caption: 'Wave survival' }
-  ]
+  SCREENSHOTS: [{"src": "assets/renewal/wave.png", "alt": "HEAVENBREAK gameplay", "caption": "Shelter defense"}, {"src": "assets/renewal/combat.png", "alt": "HEAVENBREAK gameplay", "caption": "Core Skill combat"}, {"src": "assets/renewal/railburst.jpg", "alt": "HEAVENBREAK gameplay", "caption": "Inside Railburst"}, {"src": "assets/renewal/rooftop.jpg", "alt": "HEAVENBREAK gameplay", "caption": "Train rooftop combat"}, {"src": "assets/renewal/boss.jpg", "alt": "HEAVENBREAK gameplay", "caption": "Railburst boss battle"}, {"src": "assets/renewal/refit.png", "alt": "HEAVENBREAK gameplay", "caption": "Between-battle refit"}, {"src": "assets/renewal/class.png", "alt": "HEAVENBREAK gameplay", "caption": "Class progression"}, {"src": "assets/renewal/story.png", "alt": "HEAVENBREAK gameplay", "caption": "Story replay"}]
 };
