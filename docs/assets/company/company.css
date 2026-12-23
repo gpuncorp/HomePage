@@ -68,3 +68,5 @@ header .brand{display:flex;align-items:center;gap:12px}header .brand .brand-mott
 
 /* Highlight the released Steam game against development badges. */
 .heavenbreak-card .badge{background:#74f7cf;color:#04251c;border-color:#a5ffe3;font-weight:900;box-shadow:0 3px 14px #001a1880}
+
+.game-card.bruno .game-image{background-image:none}.game-card.bruno .game-image>img{object-position:center 18%}
