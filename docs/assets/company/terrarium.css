@@ -13,3 +13,26 @@
 .t-world-lineup{border:0;background:linear-gradient(135deg,#263a4a 0%,#1b2c3c 55%,#14232f 100%)}
 
 .t-screenshot-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}@media(max-width:1000px){.t-screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.t-screenshot-grid{grid-template-columns:1fr}}
+
+/* Full title film. The artwork includes its own lower-right logo. */
+.t-film-link{gap:10px;letter-spacing:1.1px}
+.t-actions{flex-wrap:wrap;row-gap:0}
+.t-actions a{min-height:52px;display:inline-flex;align-items:center;justify-content:center}
+.t-actions .t-outline:hover{border-color:var(--cyan);color:var(--cyan)}
+.t-film{padding:30px 0 8px;scroll-margin-top:4px;max-width:max(720px, calc((100svh - 206px) * 16 / 9))}
+.t-film-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.t-film-heading h2{margin:0;font-size:clamp(19px,2.2vw,32px);letter-spacing:-.025em}
+.t-film-heading h2 span{color:var(--cyan);margin:0 .16em;font-weight:400}
+.t-runtime{color:var(--muted);font-size:12px;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+.t-film video{margin-top:20px;height:auto;aspect-ratio:16/9;object-fit:contain}
+@media(max-width:760px){
+  .t-film{padding:32px 0 0}
+  .t-film video{margin-top:14px}
+  .t-hero .t-actions{gap:10px;margin-top:24px}
+  .t-hero .t-actions a{margin-top:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px}
+}
+@media(max-width:600px){
+  body>header .gpun-brand span{display:none}
+  .t-hero .t-actions .t-film-link{flex-basis:100%}
+  .t-hero .t-actions .t-outline{flex:1 1 auto;text-align:center}
+}
