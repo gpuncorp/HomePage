@@ -1,0 +1,4 @@
+window.GPUNAdditionalRows=(window.GPUNAdditionalRows||[]).concat([
+['탱탱볼 기사단','TangTang Knights','TangTang Knights','TangTang Knights','TangTang Knights'],
+['기사를 튕기고 카드를 조합하세요. 한 번의 조준으로 시작하는 새로운 모험.','Launch your knight and combine cards. A new adventure begins with a single shot.','騎士を弾き、カードを組み合わせよう。一度の狙いから新たな冒険が始まります。','发射骑士，组合卡牌。一次瞄准，开启全新冒险。','發射騎士，組合卡牌。一次瞄準，開啟全新冒險。']]);
+(()=>{const languages=['ko','en','ja','zh-Hans','zh-Hant'];const rows=window.GPUNAdditionalRows.slice(-2);function apply(){const lang=document.documentElement.lang;const i=languages.indexOf(lang);document.querySelectorAll('.tangtang [data-ko]').forEach(e=>{const row=rows.find(r=>r[0]===e.dataset.ko);if(row)e.textContent=row[i<0?0:i]});const img=document.querySelector('.tangtang .game-image>img');if(img)img.src='tangtang-knights/assets/'+(languages.includes(lang)?lang:'ko')+'/01.jpg'}document.getElementById('language')?.addEventListener('change',apply);apply()})();
