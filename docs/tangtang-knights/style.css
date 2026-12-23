@@ -4,6 +4,6 @@
 .hero .game-logo{margin-bottom:28px;line-height:0}.game-logo img{display:block;width:min(100%,440px);height:auto;object-fit:contain}
 
 /* Keep the supplied Korean logo; localize the title and retain the knight in other languages. */
-.translated-wordmark{display:none}html:not([lang="ko"]) .ko-wordmark{display:none}html:not([lang="ko"]) .translated-wordmark{display:flex;align-items:center;gap:.3em;font-weight:900;color:#fff1c7;text-shadow:0 2px 0 #cb850d,2px 3px 0 #38220c;line-height:1.15;letter-spacing:-.5px}.knight-mark{display:block;flex:0 0 1.5em;width:1.5em;height:1.7em;background-image:url('assets/logo-transparent.png');background-size:auto 2.7em;background-position:-.35em -.4em;background-repeat:no-repeat}.localized-game-name{display:block}
+.translated-wordmark{display:none}html:not([lang="ko"]) .ko-wordmark{display:none}html:not([lang="ko"]) .translated-wordmark{display:flex;align-items:center;gap:.3em;font-weight:900;color:#fff1c7;text-shadow:0 2px 0 #cb850d,2px 3px 0 #38220c;line-height:1.15;letter-spacing:-.5px}.knight-mark{display:block;flex:0 0 1.7em;width:1.7em;height:1.7em;background-image:url('assets/logo-transparent.png');background-size:auto 2.2em;background-position:-.3em -.3em;background-repeat:no-repeat}.localized-game-name{display:block}
 
 .game-logo .translated-wordmark{font-size:clamp(30px,3.3vw,49px)}
