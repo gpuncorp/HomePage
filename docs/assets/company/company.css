@@ -55,3 +55,5 @@ header .brand{display:flex;align-items:center;gap:12px}header .brand .brand-mott
 
 /* Four GPUN projects and official STOVE platform icon. */
 .game-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:25px}.game-info .stove-platform img{filter:none}.tangtang .game-image{position:relative;background:#233423}.game-card.tangtang .game-image>img{object-fit:cover;object-position:center;height:100%;width:100%;opacity:.9}.tangtang-card-title{position:absolute;left:7%;right:7%;bottom:25px;font-size:clamp(24px,2.3vw,37px);line-height:1.2;font-weight:900;text-shadow:0 2px 15px #000;color:#ffe4a6}.game-info h3{font-size:23px}@media(max-width:1100px){.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tangtang-card-title{font-size:36px}}@media(max-width:760px){.game-grid{grid-template-columns:1fr}}
+
+.tangtang-card-title{bottom:20px;left:5%;right:5%;display:block}.tangtang-card-title img{display:block;width:100%;height:auto;object-fit:contain;filter:none;transform:none}
