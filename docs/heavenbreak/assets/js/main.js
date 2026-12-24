@@ -2,8 +2,9 @@
   'use strict';
   const config = window.HEAVENBREAK_CONFIG || {};
   const t = config.TEXT || {};
-  const video = document.querySelector('.trailer video');
-  video.addEventListener('error', () => { const note = document.querySelector('[data-video-error]'); note.textContent = t.videoFallback || 'Video unavailable. Please use the download link.'; note.hidden = false; });
+  document.querySelectorAll('.trailer video').forEach(video => {
+  video.addEventListener('error', () => { const note = video.closest('.trailer').querySelector('[data-video-error]'); note.textContent = t.videoFallback || 'Video unavailable. Please use the download link.'; note.hidden = false; });
+  });
   const select = (s) => document.querySelector(s);
   const selectAll = (s) => document.querySelectorAll(s);
   const menu = select('.menu-toggle');

@@ -80,9 +80,13 @@
   menu.querySelectorAll('a').forEach((n,i)=>{n.textContent=t.nav[i];});
   text('.secondary',t.explore);
   ['#about-title','#features-title','#gallery-title','#trailer-title','#steam-title','#projects-title'].forEach((s,i)=>text(s,t.headings[i]));
-  text('.features .section-head>p',t.featureIntro);text('.gallery .section-head>p',t.galleryIntro);text('.trailer .section-head>p',t.videoIntro);
-  text('[data-video-fallback]',t.videoFallback);text('[data-video-download]',t.download);
-  document.querySelector('.trailer video').setAttribute('aria-label','HEAVENBREAK — '+t.videoIntro);
+  text('.features .section-head>p',t.featureIntro);text('.gallery .section-head>p',t.galleryIntro);text('#railburst-trailer .section-head>p',t.videoIntro);
+  text('#trailer-title','HEAVENBREAK');text('#railburst-trailer-title','RAILBURST');
+  const gameplayLabels={ko:'HEAVENBREAK 플레이 영상',en:'HEAVENBREAK gameplay trailer',ja:'HEAVENBREAK プレイ映像',zh:'HEAVENBREAK 实机演示','zh-Hant':'HEAVENBREAK 實機演示'};
+  text('#trailer .section-head>p',gameplayLabels[code]);
+  document.querySelectorAll('[data-video-fallback]').forEach(n=>n.textContent=t.videoFallback);document.querySelectorAll('[data-video-download]').forEach(n=>n.textContent=t.download);
+  document.querySelector('#trailer video').setAttribute('aria-label',gameplayLabels[code]);
+  document.querySelector('#railburst-trailer video').setAttribute('aria-label','RAILBURST — '+t.videoIntro);
   text('#projects .section-head>p',t.otherIntro);text('.project-copy .eyebrow',t.development);text('.project-copy>p:last-of-type',t.projectText);text('.project-copy .text-link',t.projectLink+' ↗');
   text('.footer-top>div>p',t.company);document.querySelectorAll('.footer-links a').forEach((n,i)=>{n.textContent=t.footer[i];});text('.footer-bottom>a',t.top);
   text('[data-close]',t.close+' ✕');text('[data-prev]',t.prev);text('[data-next]',t.next);text('#lightbox-title',t.galleryTitle);
